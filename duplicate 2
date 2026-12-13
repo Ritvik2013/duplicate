@@ -1,0 +1,17 @@
+student_id={
+    id1={"name": "Sarah", "class": "A", "subject_intorregation": "math,science,english"},
+    id2={"name": "Arron", "class": "A", "subject_intorregation": "math,science,english"},
+    id3={"name": "Sarah", "class": "A", "subject_intorregation": "math,science,english"},
+    id4={"name": "Danya", "class": "A", "subject_intorregation": "math,science,english"},
+}
+result={}
+id_seen=[]
+for student_id, details in student_data.items():
+    unique_key=(details: ["name"],details: ["class"],details: ["subject_intorregation"])
+
+for unique_key not in id_seen:
+    id_seen=id_seen.append(unique_key)
+    result=(student_id=details)
+
+for k,v in results.item:
+    print(k,":",v)
